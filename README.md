@@ -1,11 +1,11 @@
 <div align="center">
 
-# Olá, eu sou o David Moura Silva 👋
+# Hi, I'm David Moura Silva 👋
 
 **Computer Engineer | Software Development**  
 📍 Évora, Portugal
 
-[![Portfolio Card](https://img.shields.io/badge/🌐_Cartão_Interativo-34d399?style=for-the-badge&logoColor=04130c)](https://davidsilva25.github.io/Aboutme/)
+[![Interactive Card](https://img.shields.io/badge/🌐_Interactive_Card-34d399?style=for-the-badge&logoColor=04130c)](https://davidsilva25.github.io/Aboutme/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/david-moura-da-silva/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:davidmacassilva@gmail.com)
 
@@ -13,15 +13,15 @@
 
 ---
 
-### 🧑‍💻 Sobre mim
+### 🧑‍💻 About Me
 
-Licenciado em **Engenharia Informática** pela Universidade de Évora, com especial interesse nas áreas de **Backend** e **Infraestruturas**, mas disponível para abraçar diferentes desafios profissionais. Com grande capacidade de resolução de problemas, facilidade de comunicação e gosto pelo trabalho em equipa. Tenho bastante autonomia e adapto-me rapidamente a novas tecnologias e ambientes dinâmicos.
+BSc graduate in **Computer Engineering** from the University of Évora, with a strong interest in **Backend** and **Infrastructure**, yet open to embracing diverse professional challenges. Strong problem-solving skills, clear communication, and enjoyment of teamwork. Highly autonomous and quick to adapt to new technologies and dynamic environments.
 
 ---
 
-### 🛠️ Stack & Ferramentas
+### 🛠️ Tech Stack & Tools
 
-**Linguagens:**  
+**Languages:**  
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
@@ -32,7 +32,7 @@ Licenciado em **Engenharia Informática** pela Universidade de Évora, com espec
 ![OCaml](https://img.shields.io/badge/OCaml-EC6813?style=flat-square&logo=ocaml&logoColor=white)
 ![RISC-V](https://img.shields.io/badge/RISC--V-283272?style=flat-square&logo=riscv&logoColor=white)
 
-**Backend, Infraestrutura & Ferramentas:**  
+**Backend, Infrastructure & Tools:**  
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
@@ -43,11 +43,11 @@ Licenciado em **Engenharia Informática** pela Universidade de Évora, com espec
 
 ---
 
-### 📂 Projetos em Destaque
+### 📂 Featured Projects
 
-* **Plataforma de Alojamento Estudantil** — Plataforma web full-stack com autenticação segura e validação de identidade (`REST API` • `PostgreSQL` • `OAuth 2.0 / SSO` • `KYC`)
-* **Sistema Distribuído de Monitorização Ambiental** — Recolha e consulta de métricas ambientais em tempo real (`Java / Spring Boot` • `gRPC` • `MQTT` • `Docker`)
-* **GymProgress** — Aplicação móvel nativa Android para registo e acompanhamento de treinos (`Kotlin` • `Jetpack Compose` • `MVVM`)
-* **Simulador de Sistema Operativo** — Simulador modular de processos, escalonamento Round-Robin e memória paginada (`C` • `Linux`)
+* **Student Housing Platform** — Full-stack web platform featuring secure authentication and identity verification (`REST API` • `PostgreSQL` • `OAuth 2.0 / SSO` • `KYC`)
+* **Distributed Environmental Monitoring System** — Real-time collection and querying of environmental metrics from remote sensors (`Java / Spring Boot` • `gRPC` • `MQTT` • `Docker`)
+* **GymProgress** — Native Android mobile application for tracking workouts, exercise routines, and load progression (`Kotlin` • `Jetpack Compose` • `MVVM`)
+* **Operating System Simulator** — Modular OS kernel simulator implementing process lifecycles, Round-Robin scheduling, and paged memory management (`C` • `Linux`)
 
-👉 *Explora mais detalhes sobre a minha formação, idiomas e projetos no meu [**Cartão Interativo**](https://davidsilva25.github.io/Aboutme/).*
+👉 *Explore more details about my education, languages, and projects on my [**Interactive Card**](https://davidsilva25.github.io/Aboutme/).*
